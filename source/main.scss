@@ -1,0 +1,17 @@
+@use './styles/variaveis';
+
+header {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: variaveis.$corSecundaria;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    
+    h1 {
+        color: variaveis.$corDoTexto;
+    }
+}
+
+body {
+    background-color: variaveis.$corDeFundo;
+}
