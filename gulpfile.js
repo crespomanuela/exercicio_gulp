@@ -1,6 +1,13 @@
 const gulp = require("gulp");
 const sass = require("gulp-sass")(require("sass"));
 const sourcemaps = require('gulp-sourcemaps');
+const imagemin = require('gulp-imagemin');
+
+function comprimeImages() {
+    return gulp.src('./source/images/*')
+        .pipe(imagemin())
+        .pipe(gulp.dest('./build/images'))
+}
 
 function compilaSass() {
    return gulp.src('./source/*.scss')
@@ -29,3 +36,4 @@ function dizOi(callback) {
 exports.default = gulp.parallel(funcaoPadrao, dizOi);
 exports.sass = compilaSass; 
 exports.watch = watch;
+exports.images = comprimeImages;
