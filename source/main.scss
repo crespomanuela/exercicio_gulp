@@ -1,0 +1,38 @@
+@use './styles/variaveis';
+
+header {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    
+    h1 {
+        color: variaveis.$cordoTextoSecundaria;
+    }
+}
+
+body {
+    background-color: variaveis.$corDeFundo;
+}
+
+.container-img {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 50vh;       
+    padding: 40px 0;
+
+    img {
+        max-width: 100%;
+        height: auto;
+    }
+
+    h3 {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        color: variaveis.$cordoTextoSecundaria;
+        font-size: 24px;
+    }
+}
